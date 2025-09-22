@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👋 Hi, I'm Rakhi!
 
-<!--
-**Rakhi-Shiwankar/Rakhi-Shiwankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Technology student passionate about solving real-world problems through data and automation.
 
-Here are some ideas to get you started:
+## 💡 What I Do
+- 📊 Build dashboards in Power BI & Tableau
+- 🐍 Automate tasks with Python
+- 🧠 Create impact-driven projects like NeuroEye & MediHunt
+- 🧩 Practice classic coding problems for interviews
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects Coming Soon
+- Sales Dashboard (Tableau)
+- NeuroEye – AI-based visual detection
+- MediHunt – Smart medicine finder
+
+📫 Reach me at: rakhishiwankar11@gmail.com
